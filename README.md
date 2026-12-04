@@ -1,6 +1,6 @@
 # paddleocr-demo
 
-基于 PaddleOCR 的文字检测与识别 demo（**进行中**）。
+基于 PaddleOCR 的文字检测与识别 demo（已完成）。
 
 > 仓库：https://github.com/Hearzn21/paddleocr-demo（待推送）
 
