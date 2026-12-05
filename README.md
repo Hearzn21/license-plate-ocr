@@ -1,14 +1,15 @@
 # paddleocr-demo
 
-基于 PaddleOCR 的文字检测与识别 demo（已完成）。
+基于 PaddleOCR 的文字检测与识别项目（街景基准已完成，车牌方向进行中）。
 
-> 仓库：https://github.com/Hearzn21/paddleocr-demo（待推送）
+> 仓库：https://github.com/Hearzn21/paddleocr-demo
 
 ## Roadmap
 
 - [x] 街景帧文字检测与识别 demo
 - [x] 10 帧街景批量基准（检出 21 处文字区域、平均置信度 0.976、422 ms/帧，见 docs/metrics.md）
-- [ ] 车牌识别方向（CCPD 数据微调）
+- [ ] 车牌检测训练（CCPD2020 六子集抽样，yolov8n，进行中）
+- [ ] 车牌识别基线评估（RapidOCR + 字符准确率，进行中）
 
 ## 快速开始
 
