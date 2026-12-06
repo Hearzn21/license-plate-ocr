@@ -1,8 +1,18 @@
 # license-plate-ocr
 
-基于 PaddleOCR 的文字检测与识别项目（街景基准完成，车牌检测+识别基线完成，识别微调为 roadmap）。
+基于 PaddleOCR 的文字检测与识别项目（街景基准完成，车牌检测+识别微调完成）。
 
 > 仓库：https://github.com/Hearzn21/license-plate-ocr
+
+## 结果速览
+
+| 任务 | 指标 |
+| --- | --- |
+| 街景文字识别（10 帧基准） | 检出 21 处文字区域、平均置信度 0.976 |
+| 车牌检测（CCPD-Green，yolov8n） | **mAP50 0.9998** |
+| 车牌识别（PP-OCRv3 rec 微调） | 官方验证集精确匹配 **83.7%**、端到端 **81.2%**（基线 9.6%） |
+
+> 完整数字见 docs/metrics.md、docs/plate_det.md、docs/plate_rec_finetuned.md。
 
 ## Roadmap
 
