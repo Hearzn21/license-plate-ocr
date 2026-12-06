@@ -10,7 +10,7 @@
 - [x] 10 帧街景批量基准（检出 21 处文字区域、平均置信度 0.976、422 ms/帧，见 docs/metrics.md）
 - [x] 车牌检测训练（CCPD-Green 新能源车牌，yolov8n，**mAP50 0.9998**，见 docs/plate_det.md）
 - [x] 车牌识别基线评估（RapidOCR 未微调：精确匹配 9.6%、字符准确率 39.7%，见 docs/plate_rec_baseline.md）
-- [ ] 车牌识别微调（PaddleOCR rec 在 CCPD-Green 上微调，路线已明确）
+- [x] 车牌识别微调（PP-OCRv3 rec：官方验证集 83.7%，端到端 81.2%，见 docs/plate_rec_finetuned.md）
 
 ## 快速开始
 
