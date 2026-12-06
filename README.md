@@ -1,8 +1,8 @@
-# paddleocr-demo
+# license-plate-ocr
 
 基于 PaddleOCR 的文字检测与识别项目（街景基准完成，车牌检测+识别基线完成，识别微调为 roadmap）。
 
-> 仓库：https://github.com/Hearzn21/paddleocr-demo
+> 仓库：https://github.com/Hearzn21/license-plate-ocr
 
 ## Roadmap
 
@@ -18,3 +18,4 @@
 # 复用 P1 venv
 D:\cv\steel-defect-detection\.venv\Scripts\python.exe tools/ocr_demo.py --image assets/street_frame.jpg
 ```
+
