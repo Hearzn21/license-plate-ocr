@@ -14,6 +14,12 @@
 
 > 完整数字见 docs/metrics.md、docs/plate_det.md、docs/plate_rec_finetuned.md。
 
+## 端到端演示（检测框 + 微调识别文本）
+
+![plate demo](assets/plate_demo.jpg)
+
+检测：yolov8n（mAP50 0.9998）｜ 识别：PP-OCRv3 微调模型（本例输出 皖AF03277，置信度 0.848）
+
 ## Roadmap
 
 - [x] 街景帧文字检测与识别 demo
